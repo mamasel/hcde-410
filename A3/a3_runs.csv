@@ -1,1 +1,31 @@
-run,prompt,model,version,timestamp,output,verified,notes
+﻿Run ,Prompt,Model,Version,Timestamp,Output,Verified,Notes
+1,What percentage of people answered no to the question do you celebrate thanksgiving.,Gemini,Core Gemini,53 sec,"7.37% of respondents answered ""No"" to the question ""Do you celebrate Thanksgiving?"".
+
+No: 78 respondents (7.37%)
+
+Yes: 980 respondents (92.63%)
+
+Total Respondents: 1,058",yes,This run took the longest compared to other ChatGPT runs
+2,What percentage of people answered no to the question do you celebrate thanksgiving.,Gemini,Core Gemini,40 sec,"7.37% of respondents answered ""No"" to the question ""Do you celebrate Thanksgiving?"".
+
+No: 78 respondents (7.37%)
+
+Yes: 980 respondents (92.63%)
+
+Total Respondents: 1,058",yes,It started to become efficient
+3,What percentage of people answered no to the question do you celebrate thanksgiving.,Gemini,Core Gemini,20 sec,"7.37% of respondents answered ""No"" to the question ""Do you celebrate Thanksgiving?"".
+
+No: 78 respondents (7.37%)
+
+Yes: 980 respondents (92.63%)
+
+Total Respondents: 1,058",yes,I don't know if it checked its work
+4,What percentage of people answered no to the question do you celebrate thanksgiving.,ChatGPT,GPT-6,72 sec,"7.37% of respondents answered No to “Do you celebrate Thanksgiving?”
+
+* No: 78 people
+* Yes: 980 people
+* Total: 1,058 people
+
+Calculation:
+
+\frac{78}{1058}\times100 = 7.37\%",yes,This took the longest to process compared to ChatGPT and included how the answer was calculated
