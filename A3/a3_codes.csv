@@ -1,1 +1,19 @@
-observation,theme
+﻿Observation,Theme
+Person 1,
+10:59 AM uplaoding the data,
+10:59 AM  file uploaded file uploaded,
+"10:59 AM asking the question how many people dont celebrate thanksgiving from the data: ""How many people don't celebrate thanksgiving?""",asked a question not specfic to the task
+11:00 AM submitted question and file,
+11:01 AM answer produced,
+"11:01 AM according to the AI result 78 people said they don't celebrate thanksgiving, and showed how many people said they do and don't also received percentage without asking.",Over-trust of data provided by LLM
+11:02 AM task complete,verification skiped
+,
+,
+Person 2,
+6:18 PM started finding file,
+6:19 PM On exel trying to save correctly,
+"6:20 PM located file then uploaded to ChatGPT and typed question: ""Looking at this data, what percentage of people did not celebrate thanksgiving?""",
+6:21 PM submitted question and file,
+6:21 PM the Answer produced 78 people did not celebrate thanksgiving and showed math to say that 7.37% out of total did not celebrate,Moderate trust in LLM responses
+6:21 PM Checked the document to find how many people participated in the survey,Verified one variable from data set
+6:21 PM Task complete,
